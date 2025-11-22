@@ -15,7 +15,7 @@ FPSCLOCK = pygame.time.Clock()
 
 SMALLFONT = pygame.font.Font('NanumSquareRoundB.ttf', 30)
 BIGFONT = pygame.font.Font('NanumSquareRoundB.ttf', 100)
-pygame.display.set_caption("파이게임 해보기")
+pygame.display.set_caption("game")
 
 # 아이템 이미지 로드 (같은 디렉토리에 apple.jpg, bomb.jpg가 있어야 합니다)
 try:
